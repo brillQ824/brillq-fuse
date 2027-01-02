@@ -2,7 +2,7 @@
 name: brillq-fuse
 description: Add budget limits and loop protection to an AI agent with the brillq-fuse library. Use when building or fixing an agent loop, when an agent repeats tool calls, runs too long or costs too much, or when asked to cap tokens, cost, time or steps of a run.
 license: Apache-2.0
-compatibility: Requires Python 3.10+ and the brillq-fuse package (pip install git+https://github.com/brillQ-today/brillq-fuse).
+compatibility: Requires Python 3.10+ and the brillq-fuse package (pip install brillq-fuse).
 ---
 
 # Protecting an agent loop with brillq-fuse

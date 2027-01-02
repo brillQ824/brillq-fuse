@@ -9,6 +9,7 @@ authors:
   - name: brillQ sp. z o.o.
     website: https://brillq.today
 version: 0.1.0
+date-released: 2027-01-02
 license: Apache-2.0
 url: https://github.com/brillQ-today/brillq-fuse
 repository-code: https://github.com/brillQ-today/brillq-fuse

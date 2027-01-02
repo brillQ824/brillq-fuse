@@ -10,6 +10,7 @@
 <p align="center"><b>A circuit breaker for AI agents that loop or overspend.</b></p>
 
 <p align="center">
+  <a href="https://pypi.org/project/brillq-fuse/"><img alt="Version on PyPI" src="https://img.shields.io/pypi/v/brillq-fuse?style=flat-square&label=PyPI&labelColor=2A2F35&color=C9971C&logo=pypi&logoColor=white"></a>
   <a href="https://github.com/brillQ-today/brillq-fuse/actions/workflows/ci.yml"><img alt="Status of the tests on Linux, macOS and Windows" src="https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-fuse/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&logo=github&logoColor=white&label=tests%20on%20Linux%20%C2%B7%20macOS%20%C2%B7%20Windows"></a>
   <a href="https://github.com/brillQ-today/brillq-fuse/tree/coverage"><img alt="Share of the code that the tests run" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-fuse%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35"></a>
   <a href="validation/README.md"><img alt="Status of the measurement on data made by others" src="https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-fuse/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&logo=github&logoColor=white&label=measured%20on%20data%20of%20others"></a>
@@ -45,7 +46,7 @@
 ## 🚀 Quick start
 
 ```bash
-pip install git+https://github.com/brillQ-today/brillq-fuse
+pip install brillq-fuse
 brillq-fuse demo
 ```
 
@@ -187,7 +188,7 @@ Everything else is an answer, also `[]`, `{}`, `0` and `"0 rows updated"`. If 20
 ## 📦 Install
 
 ```bash
-pip install git+https://github.com/brillQ-today/brillq-fuse
+pip install brillq-fuse
 ```
 
 Python 3.10 or newer, no dependencies.
